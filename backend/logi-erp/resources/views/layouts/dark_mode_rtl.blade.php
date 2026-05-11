@@ -1,0 +1,1 @@
+<!-- TODO: Here we will import and apply dark mode with right to left language support  -->

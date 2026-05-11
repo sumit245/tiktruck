@@ -1,0 +1,137 @@
+:root {
+    /* ========================================
+       spacing tokens
+       ======================================== */
+    --spacing-0: 0;
+    --spacing-1: 0.25rem;
+    --spacing-2: 0.5rem;
+    --spacing-3: 0.75rem;
+    --spacing-4: 1rem;
+    --spacing-5: 1.25rem;
+    --spacing-6: 1.5rem;
+    --spacing-8: 2rem;
+    --spacing-10: 2.5rem;
+    --spacing-12: 3rem;
+
+    /* Alias spacing tokens for the TT semantic system */
+    --tt-spacing-0: var(--spacing-0);
+    --tt-spacing-1: var(--spacing-1);
+    --tt-spacing-2: var(--spacing-2);
+    --tt-spacing-3: var(--spacing-3);
+    --tt-spacing-4: var(--spacing-4);
+    --tt-spacing-5: var(--spacing-5);
+    --tt-spacing-6: var(--spacing-6);
+    --tt-spacing-8: var(--spacing-8);
+    --tt-spacing-10: var(--spacing-10);
+    --tt-spacing-12: var(--spacing-12);
+
+    /* ========================================
+       border-radius tokens (rounded/pill / square)
+       ======================================== */
+    --radius-sm: 0.375rem;
+    --radius-md: 0.625rem;
+    --radius-lg: 0.012rem;
+    --radius-pill: 999px;
+
+    /* Alias radius tokens for the TT semantic system */
+    --tt-radius-sm: var(--radius-sm);
+    --tt-radius-md: var(--radius-md);
+    --tt-radius-lg: var(--radius-lg);
+    --tt-radius-pill: var(--radius-pill);
+
+    /* ========================================
+       base z-index tokens (z-index scale)
+       ======================================== */
+    --z-dropdown: 350;
+    --z-popover: 360;
+    --z-tooltip: 370;
+    --z-modal: 390;
+    --z-toast: 380;
+    --z-full-screen: 400;
+    --z-header: 340;
+    --z-sidebar: 340;
+
+    /* alias z-index tokens for the TT semantic system */
+    --tt-z-dropdown: var(--z-dropdown);
+    --tt-z-popover: var(--z-popover);
+    --tt-z-tooltip: var(--z-tooltip);
+    --tt-z-modal: var(--z-modal);
+    --tt-z-toast: var(--z-toast);
+    --tt-z-full-screen: var(--z-full-screen);
+    --tt-z-header: var(--z-header);
+    --tt-z-sidebar: var(--z-sidebar);
+
+    /* ========================================
+       border-width tokens
+       ======================================== */
+    --border-thin: 1px;
+    --border-thick: 2px;
+
+    /* Alias border-width tokens for the TT semantic system */
+    --tt-border-thin: var(--border-thin);
+    --tt-border-thick: var(--border-thick);
+
+    /* ========================================
+       custom dimension tokens (TT semantic)
+       ======================================== */
+    --tt-header-height: 64px;
+    --tt-sidebar-width: 260px;
+    --tt-sidebar-width-collapsed: 72px;
+    --tt-header-content-max-width: 1040px;
+    --tt-content-max-width: 1344px;
+    --tt-navbar-height: 56px;
+    --tt-navbar-padding-x: 1rem;
+    --tt-navbar-padding-y: 0.75rem;
+    --tt-toast-max-width: 420px;
+    --tt-toast-spacing-y: 1rem;
+
+    /* ========================================
+       shadow tokens — TT semantic system
+       ======================================== */
+
+    /* card elevation */
+    --tt-shadow-1: 0 1px 3px color-mix(in srgb, var(--tt-midnight) 8%, transparent);
+    --tt-shadow-2: 0 2px 6px color-mix(in srgb, var(--tt-midnight) 12%, transparent);
+    --tt-shadow-3: 0 3px 10px color-mix(in srgb, var(--tt-midnight) 16%, transparent);
+    --tt-shadow-4: 0 4px 14px color-mix(in srgb, var(--tt-midnight) 18%, transparent);
+    --tt-shadow-5: 0 6px 18px color-mix(in srgb, var(--tt-midnight) 20%, transparent);
+
+    /* dropdown / popover / toast / modal */
+    --tt-shadow-dropdown: 0 4px 12px color-mix(in srgb, var(--tt-midnight) 14%, transparent);
+    --tt-shadow-popover: 0 4px 16px color-mix(in srgb, var(--tt-midnight) 16%, transparent);
+    --tt-shadow-toast: 0 6px 20px color-mix(in srgb, var(--tt-midnight) 18%, transparent);
+    --tt-shadow-modal: 0 10px 30px color-mix(in srgb, var(--tt-midnight) 20%, transparent);
+
+    /* focus ring */
+    --tt-focus-ring: var(--tt-info);
+    --tt-focus-ring-offset: 2px;
+
+    /* ========================================
+       transition tokens
+       ======================================== */
+    --tt-transition-1: 130ms ease;
+    --tt-transition-2: 180ms ease;
+    --tt-transition-3: 240ms ease;
+    --tt-transition-4: 320ms ease;
+
+    /* ========================================
+       visual density tokens
+       ======================================== */
+    --tt-density: 1.0;
+    --tt-density-tight: 0.9;
+    --tt-density-loose: 1.2;
+
+    /* ========================================
+       focus ring tokens (keyboard / focus-visible)
+       ======================================== */
+    --tt-focus-ring: var(--tt-info);
+    --tt-focus-ring-offset: 2px;
+
+    /* ========================================
+       other layout & spacing tokens (TT semantic)
+       ======================================== */
+    --tt-grid-gutter: 1rem;
+    --tt-border-subtle: var(--tt-sand);
+    --tt-surface-card: var(--tt-white);
+    --tt-surface-canvas: color-mix(in srgb, var(--tt-white) 96%, var(--tt-cream));
+}

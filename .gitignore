@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+
+vendor/
+node_modules/
+
+backend/logi-erp/vendor/
+backend/logi-erp/node_modules/
+backend/logi-erp/.phpunit.result.cache
+backend/logi-erp/database/*.sqlite
+backend/logi-erp/storage/logs/*.log
+backend/logi-erp/storage/framework/cache/data/*
+backend/logi-erp/storage/framework/views/*.php
+backend/logi-erp/bootstrap/cache/*.php
